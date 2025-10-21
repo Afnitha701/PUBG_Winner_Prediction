@@ -67,6 +67,6 @@ The dataset used in this project was provided as part of a DataMites course modu
 
 ## Connect with Me
 
-📧 **Email:** yourname@gmail.com  
+📧 **Email:** afnitha.abdulrahman@gmail.com 
 🔗 **LinkedIn:** [Afnitha Abdul Rahman](https://www.linkedin.com/in/afnitha-abdul-rahman-b689b727a)  
 🌐 **Portfolio:** [Afnitha Portfolio](https://afnitha701.github.io/Afnitha-Rahman-portfolio/)
